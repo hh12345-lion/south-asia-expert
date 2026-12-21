@@ -1,4 +1,5 @@
 import Link from "next/link";
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import { PageShell } from "@/components/layout/PageShell";
 import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { RelatedLinks } from "@/components/ui/RelatedLinks";
@@ -108,7 +109,7 @@ export default function SouthAsiaAsylumExplainedPage() {
 
         <h2 className="mt-10 text-xl font-bold text-[#1A2138]">Sri Lanka: The KK Country Guidance Framework</h2>
         <p className="mt-4 text-[#3A4250] leading-relaxed">
-          KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 remains the leading country guidance for Tamil
+          KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) remains the leading country guidance for Tamil
           asylum claims. It established that Tamil asylum seekers with actual or imputed LTTE associations, high-profile
           diaspora activists, and those who have given evidence against the government face real risk on return.
           Expert witnesses assess individual profiles against this binding framework.

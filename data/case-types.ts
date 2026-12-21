@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import type { FAQ } from "@/lib/schema";
 
 export type CaseType = {
@@ -40,7 +41,7 @@ export const caseTypes: CaseType[] = [
     h1: "Upper Tribunal South Asia Expert",
     content: [
       "Upper Tribunal (UT) appeals from South Asian asylum claims require expert evidence that addresses the legal errors identified in the FTT decision and provides updated country conditions analysis. UT proceedings demand rigorous, well-sourced expert reports with clear methodology.",
-      "For Sri Lanka Tamil claims, UT appeals frequently engage KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245. Expert witnesses must assess whether the FTT correctly applied this country guidance to the appellant's specific profile.",
+      "For Sri Lanka Tamil claims, UT appeals frequently engage KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC). Expert witnesses must assess whether the FTT correctly applied this country guidance to the appellant's specific profile.",
       "For Bangladesh, India, Nepal, and Bhutan claims where no current country guidance exists, UT appeals rely heavily on the quality and independence of expert evidence. Expert witnesses provide analysis that addresses both general country conditions and the individual risk profile.",
     ],
     faqs: [
@@ -56,10 +57,10 @@ export const caseTypes: CaseType[] = [
     title: "Sri Lanka Tamil Claims",
     metaTitle: "Sri Lanka Tamil Expert | KK [2021] Country Guidance Reports",
     metaDescription:
-      "Sri Lanka Tamil expert witness for asylum tribunals. KK [2021] UKUT 00245 framework, LTTE associations, diaspora activism risk, Tamil persecution analysis.",
+      "Sri Lanka Tamil expert witness for asylum tribunals. KK [2021] UKUT 130 framework, LTTE associations, diaspora activism risk, Tamil persecution analysis.",
     h1: "Sri Lanka Tamil Claims Expert",
     content: [
-      "Sri Lanka Tamil asylum claims are governed by KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245, which established that Tamil asylum seekers with certain profiles face real risk on return. Expert witnesses assess the appellant's profile against this country guidance framework.",
+      "Sri Lanka Tamil asylum claims are governed by KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), which established that Tamil asylum seekers with certain profiles face real risk on return. Expert witnesses assess the appellant's profile against this country guidance framework.",
       "Key risk profiles include actual or imputed LTTE associations, high-profile diaspora activists, those who have given evidence against the Sri Lankan government, and individuals whose UK-based Tamil political activities have come to the attention of Sri Lankan intelligence.",
       "Expert witnesses provide analysis of the appellant's Tamil community profile, political affiliations, diaspora activities, and the current security environment in Sri Lanka for Tamils with similar profiles.",
     ],
@@ -67,7 +68,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "How does KK [2021] affect Sri Lanka Tamil expert evidence?",
         answer:
-          "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 provides the binding country guidance framework for Tamil claims. Expert witnesses must assess the appellant's profile against the risk categories identified in this case, providing analysis of LTTE associations, diaspora activism, and current conditions for Tamils on return.",
+          "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) provides the binding country guidance framework for Tamil claims. Expert witnesses must assess the appellant's profile against the risk categories identified in this case, providing analysis of LTTE associations, diaspora activism, and current conditions for Tamils on return.",
       },
     ],
   },

@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 export type GlossaryTerm = {
   term: string;
   slug: string;
@@ -45,7 +46,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     term: "Country Guidance Case",
     slug: "country-guidance-case",
     definition:
-      "A country guidance case is an Upper Tribunal decision designated as providing authoritative guidance on country conditions for a particular nationality or profile. For Sri Lanka Tamil claims, KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 is the leading country guidance case.",
+      "A country guidance case is an Upper Tribunal decision designated as providing authoritative guidance on country conditions for a particular nationality or profile. For Sri Lanka Tamil claims, KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) is the leading country guidance case.",
   },
   {
     term: "Dalit",
@@ -90,10 +91,10 @@ export const glossaryTerms: GlossaryTerm[] = [
       "Janajati refers to indigenous ethnic groups in Nepal, including various hill and mountain communities. Janajati groups face political marginalisation and discrimination, generating asylum claims alongside Madhesi and Tharu ethnic minority claims.",
   },
   {
-    term: "KK and Others [2021]",
+    term: "KK and RS [2021]",
     slug: "kk-and-others-2021",
     definition:
-      "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245. The leading country guidance case on Sri Lanka Tamil asylum claims, establishing risk profiles including actual or imputed LTTE associations, diaspora activists, and those who have given evidence against the government.",
+      "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC). The leading country guidance case on Sri Lanka Tamil asylum claims, establishing risk profiles including actual or imputed LTTE associations, diaspora activists, and those who have given evidence against the government.",
   },
   {
     term: "Khalistan",
@@ -189,7 +190,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     term: "Upper Tribunal (IAC)",
     slug: "upper-tribunal",
     definition:
-      "The Upper Tribunal (Immigration and Asylum Chamber) hears appeals from FTT decisions and issues country guidance cases binding on lower tribunals. KK and Others [2021] is the leading Upper Tribunal country guidance case for Sri Lanka Tamil claims.",
+      "The Upper Tribunal (Immigration and Asylum Chamber) hears appeals from FTT decisions and issues country guidance cases binding on lower tribunals. KK and RS [2021] is the leading Upper Tribunal country guidance case for Sri Lanka Tamil claims.",
   },
   {
     term: "Valmiki (India caste group)",

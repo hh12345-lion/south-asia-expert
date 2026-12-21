@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import type { FAQ } from "@/lib/schema";
 
 export type Country = {
@@ -88,13 +89,13 @@ export const countries: Country[] = [
     title: "Sri Lanka",
     metaTitle: "Sri Lanka Expert | Tamil Persecution & LTTE Association Claims",
     metaDescription:
-      "Sri Lanka expert witness for asylum tribunals. KK [2021] UKUT 00245 country guidance, Tamil persecution, LTTE associations, diaspora activism risk, and political opposition.",
+      "Sri Lanka expert witness for asylum tribunals. KK [2021] UKUT 130 country guidance, Tamil persecution, LTTE associations, diaspora activism risk, and political opposition.",
     h1: "Sri Lanka Country Expert",
     claimVolume: "Significant",
     keyProfiles: "Tamil/LTTE, political opposition",
-    countryGuidance: "KK [2021] UKUT 245",
+    countryGuidance: "KK [2021] UKUT 130",
     content: [
-      "Sri Lanka asylum claims are shaped by KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245, which remains the leading country guidance on Tamil persecution. Claims arise from actual or imputed LTTE associations, Tamil diaspora activism risk, political opposition persecution, human rights defender targeting, and Sinhalese Buddhist nationalism.",
+      "Sri Lanka asylum claims are shaped by KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), which remains the leading country guidance on Tamil persecution. Claims arise from actual or imputed LTTE associations, Tamil diaspora activism risk, political opposition persecution, human rights defender targeting, and Sinhalese Buddhist nationalism.",
       "Post-civil war, Tamil asylum seekers with certain profiles face real risk on return, particularly those with actual or imputed LTTE associations, high-profile diaspora activists, or those who have given evidence against the Sri Lankan government. Expert witnesses assess the individual's profile against this country guidance framework.",
       "UK-based Tamil diaspora activities, including demonstrations, fundraising, and leadership roles in Tamil organisations, can create or enhance a risk profile where they have come to the attention of Sri Lankan intelligence services. Expert witnesses assess the nature and visibility of UK-based activities and the risk they generate on return.",
     ],
@@ -102,7 +103,7 @@ export const countries: Country[] = [
       {
         question: "What is the KK country guidance on Sri Lanka?",
         answer:
-          "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 established that Tamil asylum seekers with certain profiles face real risk on return, particularly those with actual or imputed LTTE associations, high-profile diaspora activists, or those who have given evidence against the Sri Lankan government. Expert witnesses assess the individual's profile against this country guidance.",
+          "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) established that Tamil asylum seekers with certain profiles face real risk on return, particularly those with actual or imputed LTTE associations, high-profile diaspora activists, or those who have given evidence against the Sri Lankan government. Expert witnesses assess the individual's profile against this country guidance.",
       },
       {
         question: "Does diaspora Tamil activism create risk on return?",

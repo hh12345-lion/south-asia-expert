@@ -2,7 +2,8 @@ import Link from "next/link";
 import { CTASection } from "@/components/ui/CTASection";
 import { CardGrid } from "@/components/ui/CardGrid";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { homepageGraph, websiteSchema } from "@/lib/schema";
+import { FAQSection } from "@/components/ui/FAQSection";
+import { faqSchema, homepageGraph, websiteSchema } from "@/lib/schema";
 import { asylumProfiles } from "@/data/asylum-profiles";
 import { services } from "@/data/services";
 import { caseTypes } from "@/data/case-types";
@@ -11,7 +12,8 @@ import { BRIEF_CTA, BRIEF_CTA_HOW, FAQ_HREF, FORM_HREF } from "@/lib/constants";
 import { createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "South Asia Expert | Asylum Tribunal Reports",
+  // Previous title: "South Asia Expert | Asylum Tribunal Reports"
+  title: "South Asia Expert Witness | Asylum Appeal Reports",
   description:
     "South Asia expert witnesses for Bangladesh, India, Sri Lanka, Nepal and Bhutan. Country condition reports for asylum appeals and immigration tribunals.",
   path: "/",
@@ -44,10 +46,39 @@ const steps = [
   },
 ];
 
+// Added 2026-12-21
+const homeFaqs = [
+  {
+    question: "What does a South Asia expert witness do in an asylum appeal?",
+    answer:
+      "They give the tribunal independent evidence on conditions in Bangladesh, India, Sri Lanka, Nepal or Bhutan, applied to the appellant's own profile and home area. The report answers the country points in the refusal letter. The expert's duty is to the tribunal, not to the party who pays for the report.",
+  },
+  {
+    question: "When is a country expert witness needed rather than the CPIN?",
+    answer:
+      "When the Home Office's Country Policy and Information Note is out of date, does not cover the appellant's profile or district, or leaves out evidence that matters. Bangladesh after August 2024 and internal relocation in India are common examples.",
+  },
+  {
+    question: "Does the expert decide whether the appellant is credible?",
+    answer:
+      "No. Credibility is for the judge. The expert can say whether the account is consistent with the country evidence, but not whether the appellant is telling the truth.",
+  },
+  {
+    question: "Can the expert give oral evidence?",
+    answer:
+      "Yes, where the tribunal directs it or counsel asks for it. The expert can also answer written questions on the report.",
+  },
+  {
+    question: "How is a South Asia expert report funded?",
+    answer:
+      "Privately at a fixed fee for the agreed scope, or through Legal Aid with prior authority from the Legal Aid Agency obtained by the instructing solicitor.",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={[homepageGraph(), websiteSchema()]} />
+      <JsonLd data={[homepageGraph(), websiteSchema(), faqSchema(homeFaqs)]} />
 
       <section className="border-b border-[#D4CDC2] bg-[#F6F4EE]">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-2 lg:items-end lg:gap-16 lg:px-8 lg:py-24">
@@ -227,10 +258,18 @@ export default function HomePage() {
             CPIN and country guidance — beyond the generic position
           </h2>
           <p className="mt-5 max-w-2xl leading-relaxed text-[#3A4250]">
-            Stay current with South Asia CPINs and country guidance including KK [2021] for Sri Lanka Tamil claims.
-            decision-makers materials leave gaps for Bangladesh, India, Nepal, and Bhutan. Expert analysis fills them for
+            {/* Previous: "...KK [2021] for Sri Lanka Tamil claims. decision-makers materials leave gaps..." */}
+            Stay current with South Asia CPINs and country guidance including KK and RS [2021] for Sri Lanka Tamil claims.
+            The Home Office&apos;s materials leave gaps for Bangladesh, India, Nepal, and Bhutan. Expert analysis fills them for
             the FTT and Upper Tribunal.
           </p>
+        </div>
+      </section>
+
+      {/* Added 2026-12-21 */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <FAQSection faqs={homeFaqs} title="South Asia Expert Witness: Frequently Asked Questions" />
         </div>
       </section>
 

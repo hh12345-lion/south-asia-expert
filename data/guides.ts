@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import type { FAQ } from "@/lib/schema";
 
 export type Guide = {
@@ -54,10 +55,10 @@ export const guides: Guide[] = [
     slug: "sri-lanka-kk-guide",
     metaTitle: "Sri Lanka Tamil Asylum Guide | KK [2021] Country Guidance Framework",
     metaDescription:
-      "Guide to Sri Lanka Tamil asylum claims under KK [2021] UKUT 00245. LTTE association profiles, diaspora risk, expert role in Tamil persecution claims.",
+      "Guide to Sri Lanka Tamil asylum claims under KK [2021] UKUT 130. LTTE association profiles, diaspora risk, expert role in Tamil persecution claims.",
     h1: "Sri Lanka Tamil Asylum Claims: KK Country Guidance Guide",
     content: [
-      "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 is the binding country guidance for Sri Lanka Tamil asylum claims in tribunals. This guide explains the KK framework, the risk profiles it identifies, and how expert evidence supports Tamil persecution claims.",
+      "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) is the binding country guidance for Sri Lanka Tamil asylum claims in tribunals. This guide explains the KK framework, the risk profiles it identifies, and how expert evidence supports Tamil persecution claims.",
       "The KK country guidance identifies several risk profiles: Tamils with actual LTTE associations, those with imputed LTTE associations, high-profile diaspora activists, those who have given evidence against the Sri Lankan government, and individuals whose UK-based activities have attracted the attention of Sri Lankan intelligence.",
       "Expert witnesses assess the appellant's profile against each KK risk category, providing analysis of LTTE associations (actual or imputed), diaspora political activities, and current conditions for Tamils with similar profiles on return to Sri Lanka.",
       "Diaspora activism risk is a growing area of Sri Lanka Tamil claims. Expert witnesses assess the visibility of UK-based Tamil political activities, the capacity of Sri Lankan intelligence to monitor diaspora networks, and the consequences for the appellant on return.",
@@ -66,7 +67,7 @@ export const guides: Guide[] = [
       {
         question: "Does KK [2021] still apply to current Sri Lanka Tamil claims?",
         answer:
-          "Yes. KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 remains the leading country guidance for Tamil claims. Expert witnesses should assess the appellant's profile against the KK framework while noting any material changes in Sri Lankan conditions since 2021.",
+          "Yes. KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) remains the leading country guidance for Tamil claims. Expert witnesses should assess the appellant's profile against the KK framework while noting any material changes in Sri Lankan conditions since 2021.",
       },
     ],
   },

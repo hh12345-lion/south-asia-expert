@@ -1,3 +1,4 @@
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import type { FAQ } from "@/lib/schema";
 
 /** Merge country-specific FAQs with site-wide FAQs (deduplicated by question) */
@@ -31,7 +32,8 @@ export const faqs: FAQ[] = [
   {
     question: "What is the KK country guidance on Sri Lanka?",
     answer:
-      "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245 established that Tamil asylum seekers with certain profiles face real risk on return, particularly those with actual or imputed LTTE associations, high-profile diaspora activists, or those who have given evidence against the Sri Lankan government.",
+      // Previous answer: "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) established that Tamil asylum seekers with certain profiles face real risk on return, particularly those with actual or imputed LTTE associations, high-profile diaspora activists, or those who have given evidence against the Sri Lankan government.",
+      "KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC) updated the earlier guidance in GJ and Others [2013] UKUT 319. It deals with the risk on return for people whose activities in the UK, such as Tamil diaspora activism, may have come to the attention of the Sri Lankan authorities, who focus on people perceived as a threat to the unitary state.",
   },
   {
     question: "Is India a safe country for asylum?",

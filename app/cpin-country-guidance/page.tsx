@@ -1,4 +1,5 @@
 import Link from "next/link";
+// 2026-12-21: Sri Lanka country guidance citation corrected. Previously cited as "KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245"; the reported case is KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC), promulgated 27 May 2021.
 import { PageShell } from "@/components/layout/PageShell";
 import { FAQSection } from "@/components/ui/FAQSection";
 import { RelatedLinks } from "@/components/ui/RelatedLinks";
@@ -22,7 +23,7 @@ const cpinFaqs = [
   {
     question: "Which South Asian countries have country guidance?",
     answer:
-      "Only Sri Lanka has current UK Upper Tribunal country guidance: KK and Others (Sri Lanka: Tamil) CG [2021] UKUT 00245. Bangladesh, India, Nepal, and Bhutan have no current binding country guidance, making expert evidence especially important for these countries.",
+      "Only Sri Lanka has current UK Upper Tribunal country guidance: KK and RS (Sur place activities: risk) Sri Lanka CG [2021] UKUT 130 (IAC). Bangladesh, India, Nepal, and Bhutan have no current binding country guidance, making expert evidence especially important for these countries.",
   },
   {
     question: "Can expert evidence challenge decision-makers CPIN findings on South Asia?",
