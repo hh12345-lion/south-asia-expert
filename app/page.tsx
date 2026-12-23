@@ -42,7 +42,8 @@ const steps = [
   },
   {
     title: "Report for the hearing",
-    body: "CPR Part 35 and Practice Direction paragraph 10 reports, funding-compatible, typically 2–4 weeks.",
+    // Replaced 23 Dec 2026: body: "CPR Part 35 and Practice Direction paragraph 10 reports, funding-compatible, typically 2–4 weeks.",
+    body: "Reports that follow CPR Part 35 and section 9 of the Practice Direction, funding-compatible, typically 2–4 weeks.",
   },
 ];
 
@@ -154,7 +155,8 @@ export default function HomePage() {
             {[
               {
                 t: "CPR Part 35 compliant",
-                d: "Immigration Tribunal Practice Direction paragraph 10 and current expert evidence standards.",
+                // Replaced 23 Dec 2026: d: "Immigration Tribunal Practice Direction paragraph 10 and current expert evidence standards.",
+                d: "Section 9 of the First-tier Tribunal Practice Direction and current expert evidence standards.",
               },
               {
                 t: "Five countries",

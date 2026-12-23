@@ -137,9 +137,10 @@ export default function SouthAsiaAsylumExplainedPage() {
         </p>
 
         <h2 className="mt-10 text-xl font-bold text-[#1A2138]">The Role of Expert Evidence</h2>
+        {/* Replaced 23 Dec 2026: Expert witnesses provide independent, objective country condition reports compliant with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10. Reports address profile-specific risk, challenge generic */}
         <p className="mt-4 text-[#3A4250] leading-relaxed">
           Expert witnesses provide independent, objective country condition reports compliant with CPR Part 35 and
-          Immigration Tribunal Practice Direction paragraph 10. Reports address profile-specific risk, challenge generic
+          section 9 of the First-tier Tribunal Practice Direction of 1 November 2024. Reports address profile-specific risk, challenge generic
           CPIN positions, assess internal relocation viability, and provide current analysis of evolving conditions.
           Early instruction allows sufficient time for granular country analysis consistent with tribunal timetables.
         </p>

@@ -62,8 +62,10 @@ export default function WhatIsSouthAsiaExpertWitnessPage() {
         </p>
 
         <h2 className="mt-10 text-xl font-bold text-[#1A2138]">Report Standards</h2>
+        {/* Replaced 23 Dec 2026: South Asia expert reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10. */}
         <p className="mt-4 text-[#3A4250] leading-relaxed">
-          South Asia expert reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10.
+          South Asia expert reports comply with CPR Part 35 and section 9 of the First-tier Tribunal Practice
+          Direction of 1 November 2024.
           Reports cite verifiable sources including current CPINs, country guidance decisions, UN reports, and field
           research. Experts distinguish fact from opinion and do not express views on the appellant&apos;s credibility
           or ultimate refugee status.
